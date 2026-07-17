@@ -51,7 +51,7 @@ makeScreePlot<-function(prcompResult,labels,values,
     geom_point()+
     geom_vline(data=dataPlotVline, #Key.
                aes(xintercept=Value,color=Category),
-               size=0.75)+ #Default size is 0.5.
+               linewidth=0.75)+ #Default size is 0.5.
     scale_x_continuous(breaks=seq(0,nrow(dataPlot),by=10))+
     scale_y_continuous(labels=scales::number_format(accuracy=0.01))+
     scale_color_manual(values=colors)+
